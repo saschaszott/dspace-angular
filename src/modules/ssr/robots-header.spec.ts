@@ -8,7 +8,7 @@ describe('isListVariant', () => {
       '/collections/abc',
       '/collections/abc?',
       '/collections/abc?spc.page=2',
-      '/browse/author?value=Smith,%20John',
+      '/browse/author?value=a%20b',
       '/browse/title?startsWith=A',
       '/browse/title?bbm.page=3&startsWith=A',
       '/search?query=test',
